@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 
 namespace AssetRipper.Tpk.ConsoleApp;
+
 internal static class TpkEngineAssetsBlobCreator
 {
 	public static TpkEngineAssetsBlob CreateFromDirectory(string directoryPath)
